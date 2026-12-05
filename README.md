@@ -45,8 +45,9 @@
 | [ardupilot-log-diagnosis](https://github.com/BeastAyyG/ardupilot-log-diagnosis) | AI-based ArduPilot flight log analyzer & diagnostics | Python |
 | [swarm-commander-](https://github.com/BeastAyyG/swarm-commander-) | Drone swarm controller with formation management | Python |
 | [ardupilot-companion-health](https://github.com/BeastAyyG/ardupilot-companion-health) | Real-time drone health monitoring dashboard | Python |
-| [Dhaalv2](https://github.com/BeastAyyG/Dhaalv2) | Full stack TypeScript web application | TypeScript |
-| [AIR-AI-](https://github.com/BeastAyyG/AIR-AI-) | AI-powered autonomous intelligent reasoning system | Python |
+| [VaniRakshak](https://github.com/BeastAyyG/VaniRakshak) | Real-time voice deepfake detector, WavLM plus AASIST | Python |
+| [SRM-FLOW](https://github.com/BeastAyyG/SRM-FLOW) | Full stack TypeScript web application | TypeScript |
+| [AIR-AI-](https://github.com/BeastAyyG/AIR-AI-) | AI-powered autonomous drone inspection and reconnaissance | Python |
 
 ---
 
